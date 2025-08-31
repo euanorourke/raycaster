@@ -1,0 +1,17 @@
+-- TODO --
+4) Textures
+4) shooting mechanics
+5) Enemy mechanics
+
+ --NOTES--
+ math.h uses radians
+
+ useful VVV
+  https://lodev.org/cgtutor/raycasting.html
+
+
+
+-- MATHS --
+
+deltaDistX = sqrt(1 + (rayDirY^2) / (rayDirX^2))
+deltaDistY = sqrt(1 + (RayDirX^2) / (rayDirY^2))
